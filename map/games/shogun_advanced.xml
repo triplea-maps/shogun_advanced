@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0"?>
 <!DOCTYPE game SYSTEM "game.dtd">
 <game>
-	<info name="Shogun Advanced" version="2.6"/>
+	<info name="Shogun Advanced" version="2.7"/>
 	<loader javaClass="games.strategy.triplea.TripleA"/>
 	<triplea minimumVersion="2.6.14517"/>
 	<diceSides value="7"/>
@@ -1484,6 +1484,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
       <connection t1="Iga-North Ise pass" t2="Iga"/>
       <connection t1="Iga-North Ise pass" t2="North Ise"/>
       <connection t1="Iki" t2="Iki Sea"/>
+      <connection t1="Iki Sea" t2="Jeju-Do"/>
       <connection t1="Inaba Coast" t2="Tajima"/>
       <connection t1="Inaba" t2="Hoki"/>
       <connection t1="Inaba" t2="Inaba Coast"/>
@@ -1610,7 +1611,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
       <connection t1="Niigata" t2="West Echigo"/>
       <connection t1="Niigata" t2="East Echigo"/>
       <connection t1="Niigata Bay" t2="Niigata"/>
-      <connection t1="Niigata Bay" t2="Etchu"/>
+      <!--<connection t1="Niigata Bay" t2="Etchu"/>-->
       <connection t1="Niigata Bay" t2="Sado Bay"/>
       <connection t1="Niigata Bay" t2="Toyama Bay"/>
       <connection t1="Niigata Bay" t2="West Echigo"/>
@@ -1665,7 +1666,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
       <connection t1="Osaka Bay" t2="Izumi"/>
       <connection t1="Osaka Bay" t2="Kii Strait"/>
       <connection t1="Osaka Bay" t2="Shodo Bay"/>
-      <connection t1="Osaka Bay" t2="South Harima"/>
+      <!--<connection t1="Osaka Bay" t2="South Harima"/>-->
       <connection t1="Osaka" t2="Izumi"/>
       <connection t1="Osaka" t2="Osaka Bay"/>
       <connection t1="Osaka" t2="Settsu"/>
@@ -1757,7 +1758,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
       <connection t1="Shizuoka" t2="Suruga Bay"/>
       <connection t1="Shizuoka" t2="Suruga"/>
       <connection t1="Shizuoka" t2="Totomi"/>
-      <connection t1="Shodo Bay" t2="Sanuchi"/>
+      <!--<connection t1="Shodo Bay" t2="Sanuchi"/>-->
       <connection t1="Shodo Bay" t2="Seto Inland Sea"/>
       <connection t1="South Dewa" t2="North Dewa"/>
       <connection t1="South Dewa-Central Mutsu pass" t2="Central Mutsu"/>
@@ -2797,7 +2798,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
 		<option name="originalOwner" value="Mori"/>
 	</attachment>
 	<attachment name="territoryAttachment" attatchTo="Izumi" javaClass="TerritoryAttachment" type="territory">
-		<option name="production" value="4"/> 
+		<option name="production" value="5"/> 
     </attachment>
 	<attachment name="territoryAttachment" attatchTo="Tanegashima" javaClass="TerritoryAttachment" type="territory">
 		<option name="production" value="4"/><!--  seatrade-->
@@ -2856,7 +2857,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
 		<option name="production" value="5"/>
 	</attachment>
 	<attachment name="territoryAttachment" attatchTo="Hoki" javaClass="TerritoryAttachment" type="territory">
-		<option name="production" value="4"/>
+		<option name="production" value="5"/>
 		<option name="originalOwner" value="Amago"/>
     </attachment>
 	<attachment name="territoryAttachment" attatchTo="Hitachi" javaClass="TerritoryAttachment" type="territory">
@@ -2957,7 +2958,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
 		<option name="originalOwner" value="Takeda"/>
     </attachment>
     <attachment name="territoryAttachment" attatchTo="North Mino" javaClass="TerritoryAttachment" type="territory">
-		<option name="production" value="7"/>
+		<option name="production" value="6"/>
     </attachment>
 	<attachment name="territoryAttachment" attatchTo="East Kii" javaClass="TerritoryAttachment" type="territory">
 		<option name="production" value="3"/>
@@ -3023,7 +3024,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
 		<option name="production" value="3"/>
 	</attachment>
 	<attachment name="territoryAttachment" attatchTo="South Mino" javaClass="TerritoryAttachment" type="territory">
-		<option name="production" value="6"/>
+		<option name="production" value="5"/>
 	</attachment>
 	<attachment name="territoryAttachment" attatchTo="Suo" javaClass="TerritoryAttachment" type="territory">
 		<option name="production" value="6"/>
@@ -3578,7 +3579,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
 		<option name="territoryEffect" value="Urban" />
 	</attachment>
 	<attachment name="territoryAttachment" attatchTo="Funai" javaClass="TerritoryAttachment" type="territory">
-		<option name="production" value="4"/>
+		<option name="production" value="5"/>
 		<option name="capital" value="Otomo"/>
 		<option name="originalOwner" value="Otomo"/>
 		<option name="victoryCity" value="1"/>	<!-- Capital -->
@@ -3665,7 +3666,7 @@ V. Support for sea units from land units   :   Ships with missile units onboard 
 		<option name="territoryEffect" value="Urban" />
 	</attachment>
 	<attachment name="territoryAttachment" attatchTo="Wakayama" javaClass="TerritoryAttachment" type="territory">
-		<option name="production" value="3"/>
+		<option name="production" value="4"/>
 		<option name="originalOwner" value="Hatakeyama"/>
 		<option name="victoryCity" value="1"/>	
 		<option name="territoryEffect" value="Urban" />
